@@ -52,7 +52,6 @@ GEM
     nio4r (2.5.8-java)
     nokogiri (1.12.5-java)
       racc (~> 1.4)
-    prometheus-client (4.0.0)
     pry (0.14.1-java)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -105,7 +104,6 @@ DEPENDENCIES
   i18n
   jbuilder
   nokogiri
-  prometheus-client
   pry-debugger-jruby
   puma
   rack-contrib

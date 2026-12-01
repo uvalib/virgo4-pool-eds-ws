@@ -2,14 +2,7 @@
 # App initialization used in config.ru and test.rb
 #
 
-#
-# Prometheus
-#
-require 'prometheus/middleware/collector'
-require 'prometheus/middleware/exporter'
 Cuba.use Rack::Deflater, if: ->(_, _, _, body) { body.respond_to?( :map ) && body.map(&:bytesize).reduce(0, :+) > 512 }
-Cuba.use Prometheus::Middleware::Collector
-Cuba.use Prometheus::Middleware::Exporter
 
 #
 # Logger

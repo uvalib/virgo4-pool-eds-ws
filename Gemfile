@@ -18,9 +18,6 @@ gem 'rack-jwt'
 
 gem 'i18n'
 
-# prometheus for monitoring
-gem 'prometheus-client'
-
 group :development do
   gem 'dotenv', require: 'dotenv/load'
   gem 'pry-debugger-jruby'
