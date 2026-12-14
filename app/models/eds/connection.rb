@@ -131,6 +131,10 @@ module EDS::Connection
         self.error_message = 'Unable to establish a session with EBSCO. Please try again later.'
         self.status_code = 500
         $logger.error 'EDS session still invalid after login retry'
+      elsif e.message == 'Record not found'
+        # status_code already set to 404;
+        self.error_message = e.message
+        $logger.warn 'Record not found'
       else
         self.error_message = e.message
         self.status_code = 500
